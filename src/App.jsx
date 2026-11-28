@@ -7,6 +7,7 @@ import KTMello from "./components/KTMello";
 import Jay2X from "./components/Jay2X";
 import J74L from "./components/J74L";
 import AJ from "./components/aj";
+import Brina from "./components/Brina";
 import "./App.css";
 import karsonLogo from './assets/images/karson-blu-logo.jpg.jpeg'
 import karsonPhoto from "./assets/images/karson-photo.png";
@@ -47,6 +48,7 @@ const pathToPage = (pathname) => {
     "/jay2x": "jay2x",
     "/j74l": "j74l",
     "/aj": "aj",
+    "/brina": "brina",
     "/aj-harris": "aj",
     "/shop": "shop",
     "/contact": "contact",
@@ -67,6 +69,7 @@ const pageToPath = {
   jay2x: "/jay2x",
   j74l: "/j74l",
   aj: "/aj",
+  brina: "/brina",
   shop: "/shop",
   contact: "/contact",
   events: "/events",
@@ -117,6 +120,9 @@ if (page === "jay2x") {
 }
 if (page === "j74l") {
   return <J74L onBack={() => navigate("home")} onShop={() => { setShopReturnPage("j74l"); navigate("shop"); }} />;
+}
+if (page === "brina") {
+  return <Brina onBack={() => navigate("home")} />;
 }
 if (page === "aj") {
   return <AJ onBack={() => navigate("home")} />;
@@ -448,7 +454,7 @@ boxSizing: "border-box",
 
      </section>
      <section className="krew-section">
-  <h2>MEET THE FOUNDER</h2>
+  <h2>MEET THE LEADERSHIP</h2>
 
   <div className="krew-grid">
    <a
@@ -464,6 +470,20 @@ boxSizing: "border-box",
       <h3>AJ HARRIS</h3>
       <p>Founder • Manager • Creative Director</p>
       <span>The guy behind Blu's Krew.</span>
+    </a>
+    <a
+      className="krew-card"
+      href="/brina"
+      onClick={() => {
+        window.gtag?.("event", "page_view", {
+          page_title: "Brina | Chief Administration Officer",
+          page_path: "/brina",
+        });
+      }}
+    >
+      <h3>BRINA</h3>
+      <p>Chief Administration Officer (CAO)</p>
+      <span>Scheduling • Outreach • Client Vetting</span>
     </a>
   </div>
 </section>

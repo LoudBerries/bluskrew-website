@@ -2035,3 +2035,35 @@ nav span {
 
 /* Preserve card appearance while exposing real crawlable links. */
 a.artist-card, a.krew-card { color: inherit; text-decoration: none; }
+
+/* Leadership links sit together; stack only when space is limited. */
+.krew-section { padding: 60px 24px; }
+.krew-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 960px;
+  margin: 30px auto 0;
+}
+.krew-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 30px 24px;
+  border: 1px solid rgba(77, 166, 255, 0.35);
+  border-radius: 14px;
+  background: rgba(77, 166, 255, 0.06);
+}
+.krew-card h3 { margin: 0 0 12px; }
+.krew-card p { margin: 0 0 12px; }
+.krew-card span { font-size: 0.9rem; }
+.krew-card:hover, .krew-card:focus-visible { border-color: #4da6ff; }
+.brina-intro { font-size: 1.1rem; line-height: 1.8; }
+.brina-portrait img { display: block; height: auto; max-height: none; }
+.brina-page .aj-eyebrow, .brina-page .aj-section-label { font-size: 0.9rem; }
+@media (max-width: 600px) {
+  .krew-grid { grid-template-columns: 1fr; }
+  .brina-page { padding: 24px 18px; }
+}
+.brina-page .artist-instagram { display: inline-flex; align-items: center; gap: 10px; }
+.brina-page .instagram-icon { width: 22px; height: 22px; flex: none; }

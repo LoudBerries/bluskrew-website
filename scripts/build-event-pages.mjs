@@ -115,13 +115,15 @@ const seoPages = [
   ["jay2x", "Jay2X | Artist Profile & Booking | Blu's Krew", "Discover Jay2X, his music, artist profile and booking information with Blu's Krew Media."],
   ["j74l", "J74L | Artist Profile & Booking | Blu's Krew", "Explore J74L's artist profile, music and booking information with Blu's Krew Media."],
   ["aj", "AJ Harris | Founder of Blu's Krew Media", "Meet AJ Harris, founder and creative director of Blu's Krew Media."],
+  ["brina", "Brina | Chief Administration Officer | Blu's Krew", "Meet Brina, Chief Administration Officer of Blu's Krew. Scheduling, outreach, client vetting, and a drive to help artists win."],
   ["shop", "Shop | Blu's Krew", "Explore merchandise from Blu's Krew and its artists."],
   ["contact", "Contact | Blu's Krew Media", "Contact Blu's Krew Media about bookings, partnerships, events and artist opportunities."],
   ["blu-chek-reviews", "Blu Chek Record Reviews | Blu's Krew", "Explore Blu Chek record reviews and submit independent music for review."]
 ];
 for (const [path, title, description] of seoPages) {
   const safe = value => value.replaceAll("&", "&amp;").replaceAll('"', "&quot;");
-  const url = "https://bluskrew.media/" + path + "/";
+  const url = "https://bluskrew.media/" + path + (path === "brina" ? "" : "/");
+  const shareImage = path === "brina" ? "brina.jpeg" : "blus-krew-share.jpg";
   const meta = `
     <title>${safe(title)}</title>
     <meta name="description" content="${safe(description)}" />
@@ -131,11 +133,11 @@ for (const [path, title, description] of seoPages) {
     <meta property="og:title" content="${safe(title)}" />
     <meta property="og:description" content="${safe(description)}" />
     <meta property="og:url" content="${url}" />
-    <meta property="og:image" content="https://bluskrew.media/images/blus-krew-share.jpg" />
+    <meta property="og:image" content="https://bluskrew.media/images/${shareImage}" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${safe(title)}" />
     <meta name="twitter:description" content="${safe(description)}" />
-    <meta name="twitter:image" content="https://bluskrew.media/images/blus-krew-share.jpg" />
+    <meta name="twitter:image" content="https://bluskrew.media/images/${shareImage}" />
   `;
   const html = home
     .replace(/<title>[^<]*<\/title>/, "")
