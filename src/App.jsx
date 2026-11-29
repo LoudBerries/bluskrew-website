@@ -49,6 +49,7 @@ const pathToPage = (pathname) => {
     "/j74l": "j74l",
     "/aj": "aj",
     "/brina": "brina",
+    "/community": "community",
     "/aj-harris": "aj",
     "/shop": "shop",
     "/contact": "contact",
@@ -70,6 +71,7 @@ const pageToPath = {
   j74l: "/j74l",
   aj: "/aj",
   brina: "/brina",
+  community: "/community",
   shop: "/shop",
   contact: "/contact",
   events: "/events",
@@ -108,6 +110,7 @@ export default function App() {
     window.scrollTo(0, 0);
   }, []);
 
+if (page === "community") return <main style={{background:"#07111f",color:"white",minHeight:"100vh",padding:"24px",boxSizing:"border-box"}}><section style={{maxWidth:"760px",margin:"0 auto",overflowWrap:"break-word"}}><a href="/" style={{color:"#9edcff"}}>← Home</a><h1>COMMUNITY</h1><p>Beyond the music. Blu’s Krew and Live Life Elevated believe in showing up, giving back and building stronger communities together.</p><h2>Gratitude in Action</h2><p>Our Feed My Starving Children volunteer story is coming soon.</p></section></main>;
 if (page === "shop") return <Shop onBack={() => navigate(shopReturnPage)} />;
   if (page === "karson") {
 return <KarsonBlu onBack={() => navigate("home")} onShop={() => { setShopReturnPage("karson"); navigate("shop"); }} />;
@@ -293,6 +296,7 @@ boxSizing: "border-box",
 <a href="/#artists">Artists</a>
 <a href="/#media">Media</a>
 <a href="/news">News</a>
+<a href="/community">Community</a>
 <a href="/#artist-development">Artist Development</a>
 <a className="site-nav-feature" href="/blu-chek-reviews">Reviews</a>
 <a href="/shop">Shop</a>
