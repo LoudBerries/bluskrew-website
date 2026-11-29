@@ -18,7 +18,7 @@ function Duke({ onBack }) {
             </div>
           ) : (
             <img
-              src="/images/duke.jpeg"
+              src="/images/IMG_0554.jpeg"
               alt="Maintain Entertainment orchestration artwork, featuring an orchestra, music production gear and the Maintain logo"
               width="1263"
               height="1152"
