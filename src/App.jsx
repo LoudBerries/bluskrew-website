@@ -541,10 +541,10 @@ boxSizing: "border-box",
   }}
 >
       <h3>AJ HARRIS</h3>
-      <p>Founder • Manager • Creative Director</p>
-      <span>The guy behind Blu's Krew.</span>
+      <p>Senior Founding Partner • CEO, Media</p>
+      <span>Media leadership and strategy.</span>
     </a>
-    <a className="krew-card" href="/duke"><h3>DUKE | THE ORCHESTRATOR</h3><p>CEO of Blu’s Krew Entertainment</p><span>Founder of Maintain Entertainment</span></a>
+    <a className="krew-card" href="/duke"><h3>MAINTAIN | THE ORCHESTRATOR</h3><p>Senior Founding Partner • CEO, Entertainment</p><span>Founder of Maintain Entertainment</span></a>
     <a
       className="krew-card"
       href="/brina"
@@ -556,7 +556,7 @@ boxSizing: "border-box",
       }}
     >
       <h3>BRINA</h3>
-      <p>Chief Administration Officer (CAO)</p>
+      <p>Junior Partner • Chief Administrative Officer</p>
       <span>Scheduling • Outreach • Client Vetting</span>
     </a>
   </div>
