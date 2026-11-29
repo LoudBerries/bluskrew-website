@@ -40,4 +40,6 @@
 /about/ /about/index.html 200
 /community /community/index.html 200
 /community/ /community/index.html 200
+/duke /index.html 200
+/duke/ /index.html 200
 /*    /404.html 404
