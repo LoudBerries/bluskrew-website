@@ -1,0 +1,35 @@
+import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { join } from "node:path";
+
+const dist = "dist";
+const source = readFileSync(join(dist, "index.html"), "utf8");
+const pageUrl = "https://bluskrew.media/community";
+const imageUrl = "https://bluskrew.media/ChatGPT%20Image%20Nov%2028%2C%202026%2C%2010_55_20%20PM.jpg";
+const title = "Gratitude in Action | Live Life Elevated & Blu’s Krew";
+const summary = "Live Life Elevated and Blu’s Krew volunteered at Feed My Starving Children in Coon Rapids, helping pack 15,984 meals alongside Twin Cities families.";
+const imageAlt = "Volunteers laughing and packing nutritious meals at Feed My Starving Children";
+const escapeAttr = (value) => value.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;");
+let html = source;
+const replaceMeta = (name, value, isProperty = true) => {
+  const attr = isProperty ? "property" : "name";
+  const matcher = new RegExp('<meta\\s+' + attr + '="' + name + '"[^>]*>', 'i');
+  const tag = '<meta ' + attr + '="' + name + '" content="' + escapeAttr(value) + '">';
+  html = matcher.test(html) ? html.replace(matcher, tag) : html.replace('</head>', tag + '</head>');
+};
+html = html.replace(/<title>[^<]*<\/title>/i, '<title>' + title + '</title>');
+replaceMeta("description", summary, false);
+replaceMeta("og:type", "article");
+replaceMeta("og:title", title);
+replaceMeta("og:description", summary);
+replaceMeta("og:url", pageUrl);
+replaceMeta("og:image", imageUrl);
+replaceMeta("og:image:secure_url", imageUrl);
+replaceMeta("og:image:alt", imageAlt);
+replaceMeta("twitter:image", imageUrl, false);
+replaceMeta("twitter:image:alt", imageAlt, false);
+replaceMeta("twitter:title", title, false);
+replaceMeta("twitter:description", summary, false);
+html = html.replace(/<link rel="canonical"[^>]*>/i, '<link rel="canonical" href="' + pageUrl + '">');
+mkdirSync(join(dist, "community"), { recursive: true });
+writeFileSync(join(dist, "community", "index.html"), html);
+console.log("Built Community page with its own article sharing preview.");
