@@ -8,6 +8,7 @@ import Jay2X from "./components/Jay2X";
 import J74L from "./components/J74L";
 import AJ from "./components/aj";
 import Brina from "./components/Brina";
+import PublisherAbout from "./components/PublisherAbout";
 import "./App.css";
 import karsonLogo from './assets/images/karson-blu-logo.jpg.jpeg'
 import karsonPhoto from "./assets/images/karson-photo.png";
@@ -50,6 +51,7 @@ const pathToPage = (pathname) => {
     "/aj": "aj",
     "/brina": "brina",
     "/community": "community",
+    "/about": "about",
     "/aj-harris": "aj",
     "/shop": "shop",
     "/contact": "contact",
@@ -72,6 +74,7 @@ const pageToPath = {
   aj: "/aj",
   brina: "/brina",
   community: "/community",
+  about: "/about",
   shop: "/shop",
   contact: "/contact",
   events: "/events",
@@ -171,6 +174,7 @@ if (page === "community") return (
     </article>
   </main>
 );
+if (page === "about") return <PublisherAbout />;
 if (page === "shop") return <Shop onBack={() => navigate(shopReturnPage)} />;
   if (page === "karson") {
 return <KarsonBlu onBack={() => navigate("home")} onShop={() => { setShopReturnPage("karson"); navigate("shop"); }} />;
@@ -356,6 +360,7 @@ boxSizing: "border-box",
 <a href="/#artists">Artists</a>
 <a href="/#media">Media</a>
 <a href="/news">News</a>
+<a href="/about">About</a>
 <a href="/community">Community</a>
 <a href="/#artist-development">Artist Development</a>
 <a className="site-nav-feature" href="/blu-chek-reviews">Reviews</a>
