@@ -8,6 +8,7 @@ import Jay2X from "./components/Jay2X";
 import J74L from "./components/J74L";
 import AJ from "./components/aj";
 import Brina from "./components/Brina";
+import Duke from "./components/Duke";
 import PublisherAbout from "./components/PublisherAbout";
 import "./App.css";
 import karsonLogo from './assets/images/karson-blu-logo.jpg.jpeg'
@@ -50,6 +51,7 @@ const pathToPage = (pathname) => {
     "/j74l": "j74l",
     "/aj": "aj",
     "/brina": "brina",
+    "/duke": "duke",
     "/community": "community",
     "/about": "about",
     "/aj-harris": "aj",
@@ -73,6 +75,7 @@ const pageToPath = {
   j74l: "/j74l",
   aj: "/aj",
   brina: "/brina",
+  duke: "/duke",
   community: "/community",
   about: "/about",
   shop: "/shop",
@@ -188,6 +191,7 @@ if (page === "jay2x") {
 if (page === "j74l") {
   return <J74L onBack={() => navigate("home")} onShop={() => { setShopReturnPage("j74l"); navigate("shop"); }} />;
 }
+if (page === "duke") { return <Duke onBack={() => navigate("home")} />; }
 if (page === "brina") {
   return <Brina onBack={() => navigate("home")} />;
 }
@@ -540,6 +544,7 @@ boxSizing: "border-box",
       <p>Founder • Manager • Creative Director</p>
       <span>The guy behind Blu's Krew.</span>
     </a>
+    <a className="krew-card" href="/duke"><h3>DUKE | THE ORCHESTRATOR</h3><p>CEO of Blu’s Krew Entertainment</p><span>Founder of Maintain Entertainment</span></a>
     <a
       className="krew-card"
       href="/brina"
