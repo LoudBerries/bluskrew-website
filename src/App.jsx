@@ -110,7 +110,67 @@ export default function App() {
     window.scrollTo(0, 0);
   }, []);
 
-if (page === "community") return <main style={{background:"#07111f",color:"white",minHeight:"100vh",padding:"24px",boxSizing:"border-box"}}><section style={{maxWidth:"760px",margin:"0 auto",overflowWrap:"break-word"}}><a href="/" style={{color:"#9edcff"}}>← Home</a><h1>COMMUNITY</h1><p>Beyond the music. Blu’s Krew and Live Life Elevated believe in showing up, giving back and building stronger communities together.</p><h2>Gratitude in Action</h2><p>Our Feed My Starving Children volunteer story is coming soon.</p></section></main>;
+if (page === "community") return (
+  <main style={{ background: "#07111f", color: "#f5f7fb", minHeight: "100vh", boxSizing: "border-box", padding: "clamp(16px, 5vw, 36px)", fontFamily: "Arial, sans-serif", overflowX: "hidden" }}>
+    <article style={{ width: "100%", maxWidth: "800px", margin: "0 auto", boxSizing: "border-box", overflowWrap: "anywhere" }}>
+      <nav style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "16px", marginBottom: "32px", fontSize: "14px" }}>
+        <a href="/" style={{ color: "#b9e7ff", textDecoration: "none" }}>← Blu’s Krew Home</a>
+        <a href="/community" style={{ color: "#b9e7ff", textDecoration: "none", fontWeight: 700 }}>Community</a>
+      </nav>
+      <p style={{ color: "#9dd8f5", fontWeight: 800, letterSpacing: "0.15em", fontSize: "12px", textTransform: "uppercase", margin: "0 0 12px" }}>BLU’S KREW × LIVE LIFE ELEVATED • COMMUNITY</p>
+      <h1 style={{ fontSize: "clamp(34px, 7vw, 58px)", lineHeight: 1.08, letterSpacing: "-0.035em", margin: "0 0 15px" }}>Gratitude in Action</h1>
+      <p style={{ color: "#d2dfeb", fontSize: "clamp(17px, 3vw, 21px)", lineHeight: 1.5, margin: "0 0 16px" }}>Giving Back with Feed My Starving Children</p>
+      <p style={{ color: "#aabccc", fontSize: "13px", margin: "0 0 28px" }}>November 28, 2026 • Coon Rapids, Minnesota • Live Life Elevated & Blu’s Krew</p>
+      <figure style={{ margin: "0 0 30px" }}>
+        <img src={encodeURI("/ChatGPT Image Nov 28, 2026, 10_56_15 PM.jpg")} alt="Volunteers working together at the meal packing event, with family members smiling in the background" style={{ width: "100%", maxWidth: "100%", height: "auto", display: "block", borderRadius: "12px" }} />
+        <figcaption style={{ color: "#bfd0df", fontSize: "13px", lineHeight: 1.6, paddingTop: "10px" }}>Different generations, different backgrounds, one common mission: feeding children around the world.</figcaption>
+      </figure>
+      <div style={{ maxWidth: "720px", margin: "0 auto", fontFamily: "Georgia, serif", fontSize: "clamp(17px, 2.7vw, 20px)", lineHeight: 1.85 }}>
+        <p>When the bell rang, a room full of strangers erupted in cheers. We hadn’t won a trophy or a cash prize. We had filled another pallet with food destined for children facing hunger somewhere in the world.</p>
+        <p>On Saturday, November 28, 2026, members of Live Life Elevated and Blu’s Krew joined other volunteers at Feed My Starving Children in Coon Rapids, Minnesota, to turn gratitude into action.</p>
+        <p>For ninety minutes, with Christmas music playing, laughter filling the room and everyone working toward a common goal, we were reminded of how much good ordinary people can accomplish when they come together.</p>
+        <h2 style={{ fontFamily: "Arial, sans-serif", fontSize: "clamp(23px, 4.8vw, 32px)", lineHeight: 1.2, marginTop: "40px" }}>Strangers Becoming Teammates</h2>
+        <p>After checking in, washing our hands and putting on protective gear, we watched a short presentation about the impact volunteers can have on children around the world. Then it was time to get to work.</p>
+        <p>Scooping rice, soy and a vitamin blend into bags, weighing them, heat-sealing them and boxing the finished meals quickly became a rhythm.</p>
+        <figure style={{ margin: "28px 0" }}>
+          <img src={encodeURI("/ChatGPT Image Nov 28, 2026, 10_55_20 PM.jpg")} alt="A volunteer laughing near a person scooping ingredients with blue gloves" loading="lazy" style={{ width: "100%", height: "auto", display: "block", borderRadius: "12px" }} />
+          <figcaption style={{ color: "#bfd0df", fontFamily: "Arial, sans-serif", fontSize: "13px", lineHeight: 1.6, paddingTop: "10px" }}>Laughter, teamwork and a shared purpose made giving back an unforgettable experience.</figcaption>
+        </figure>
+        <p>Each packing station was named after a country. Ours, Station Five, represented Haiti. Every time we completed a box, we shouted “Haiti!” A volunteer would collect it, and we would cheer before getting right back to work.</p>
+        <p>Meanwhile, Station Zaire was giving us some serious competition. It seemed like every time we finished one box, they had finished two. We certainly weren’t slacking, but whatever system they had going over there was working!</p>
+        <p>Our station completed twelve boxes, and although the competition was friendly, there were no losers in that room. Every box represented another opportunity to feed children in need.</p>
+        <figure style={{ margin: "28px 0" }}>
+          <img src={encodeURI("/ChatGPT Image Nov 28, 2026, 10_55_44 PM.jpg")} alt="Live Life Elevated volunteer in black LoudBerries shirt working alongside fellow volunteers" loading="lazy" style={{ width: "100%", height: "auto", display: "block", borderRadius: "12px" }} />
+          <figcaption style={{ color: "#bfd0df", fontFamily: "Arial, sans-serif", fontSize: "13px", lineHeight: 1.6, paddingTop: "10px" }}>Every bag sealed brings another nutritious meal one step closer to a child in need.</figcaption>
+        </figure>
+        <h2 style={{ fontFamily: "Arial, sans-serif", fontSize: "clamp(23px, 4.8vw, 32px)", lineHeight: 1.2, marginTop: "40px" }}>Giving Back Across Generations</h2>
+        <p>One of the most rewarding parts of the experience was sharing it with our family, especially the younger generation. Giving children an opportunity to participate in something bigger than themselves teaches lessons about teamwork, compassion and taking action.</p>
+        <figure style={{ margin: "28px 0" }}>
+          <img src={encodeURI("/ChatGPT Image Nov 28, 2026, 10_55_33 PM.jpg")} alt="Family members and volunteers at a packing station with boxes behind them" loading="lazy" style={{ width: "100%", height: "auto", display: "block", borderRadius: "12px" }} />
+          <figcaption style={{ color: "#bfd0df", fontFamily: "Arial, sans-serif", fontSize: "13px", lineHeight: 1.6, paddingTop: "10px" }}>Teaching the next generation that making a difference begins with taking action.</figcaption>
+        </figure>
+        <p>We also met people from different walks of life throughout the Twin Cities. We exchanged stories, shared jokes and enjoyed each other’s company while working toward a common goal. Between the Christmas music, conversations and cheering, volunteering felt less like an obligation and more like a celebration with a purpose.</p>
+        <h2 style={{ fontFamily: "Arial, sans-serif", fontSize: "clamp(23px, 4.8vw, 32px)", lineHeight: 1.2, marginTop: "40px" }}>Ninety Minutes. A Year of Impact.</h2>
+        <p>By the end of our volunteer session, everyone in the room had collectively packed <strong>74 boxes containing 15,984 meals</strong>, enough to provide 44 children with a daily meal for an entire year.</p>
+        <p>We didn’t know exactly where the meals we packaged would be sent, and we didn’t need to. Knowing that our time and effort could make a difference in the lives of children somewhere in the world was enough.</p>
+        <figure style={{ margin: "28px 0" }}>
+          <img src={encodeURI("/ChatGPT Image Nov 28, 2026, 10_54_49 PM.jpg")} alt="Family group posing in front of the results board showing 74 boxes and 15,984 meals" loading="lazy" style={{ width: "100%", height: "auto", display: "block", borderRadius: "12px" }} />
+          <figcaption style={{ color: "#bfd0df", fontFamily: "Arial, sans-serif", fontSize: "13px", lineHeight: 1.6, paddingTop: "10px" }}>Together, we helped pack 15,984 meals, enough to provide 44 children with a daily meal for an entire year.</figcaption>
+        </figure>
+        <h2 style={{ fontFamily: "Arial, sans-serif", fontSize: "clamp(23px, 4.8vw, 32px)", lineHeight: 1.2, marginTop: "40px" }}>More Than a Season of Gratitude</h2>
+        <p>During a time of year when many of us reflect on what we are thankful for, this experience gave us an opportunity to express that gratitude through action. It was a blessing to give back, and a reminder that making a meaningful difference doesn’t always require a large financial contribution. Sometimes it simply requires showing up.</p>
+        <p>On behalf of Live Life Elevated and Blu’s Krew, we extend our appreciation to Feed My Starving Children, its staff and the volunteers who made this experience so enjoyable. We will be back, and we hope to bring more members of our extended Blu’s Krew family with us.</p>
+        <p>Feed My Starving Children offers volunteer opportunities in Coon Rapids, Eagan and Chanhassen, Minnesota. Find a location that works for you, bring your family and friends, and experience the joy of giving back.</p>
+        <p>Hopefully, next time, you’ll be standing in that room cheering alongside us.</p>
+      </div>
+      <div style={{ marginTop: "35px", padding: "24px", border: "1px solid #335777", borderRadius: "14px", background: "#10253a" }}>
+        <p style={{ fontSize: "14px", marginTop: 0, color: "#c9dbeb" }}>Want to join a future volunteer session?</p>
+        <a href="https://www.fmsc.org/" target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", maxWidth: "100%", padding: "13px 19px", borderRadius: "8px", background: "#d5f1ff", color: "#081c30", fontWeight: 800, fontSize: "15px", textAlign: "center", boxSizing: "border-box", textDecoration: "none" }}>Explore Feed My Starving Children volunteering ↗</a>
+      </div>
+      <p style={{ color: "#b0c1d0", fontSize: "13px", marginTop: "30px" }}>A community story from Live Life Elevated and Blu’s Krew.</p>
+    </article>
+  </main>
+);
 if (page === "shop") return <Shop onBack={() => navigate(shopReturnPage)} />;
   if (page === "karson") {
 return <KarsonBlu onBack={() => navigate("home")} onShop={() => { setShopReturnPage("karson"); navigate("shop"); }} />;
