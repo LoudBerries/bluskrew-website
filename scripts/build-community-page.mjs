@@ -25,6 +25,8 @@ replaceMeta("og:url", pageUrl);
 replaceMeta("og:image", imageUrl);
 replaceMeta("og:image:secure_url", imageUrl);
 replaceMeta("og:image:alt", imageAlt);
+replaceMeta("og:image:width", "1536");
+replaceMeta("og:image:height", "1152");
 replaceMeta("twitter:image", imageUrl, false);
 replaceMeta("twitter:image:alt", imageAlt, false);
 replaceMeta("twitter:title", title, false);
