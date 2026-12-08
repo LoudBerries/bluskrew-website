@@ -392,7 +392,15 @@ boxSizing: "border-box",
        <a href="/blu-chek-reviews" className="blu-chek-home-button">READ THE REVIEWS</a>
      </section>
 
-     <section className="blu-chek-home-feature" aria-labelledby="karson-news-title">
+     <section className="blu-chek-home-feature" aria-labelledby="ak-news-title">
+        <div className="blu-chek-home-copy">
+          <p className="blu-chek-home-eyebrow">MAN OF THE YEAR 2026</p>
+          <h2 id="ak-news-title">BIG HOMIE AK: A CHAMPION BEYOND THE COURT</h2>
+          <p>Champion. Community. Mentor. Celebrating Arvesta “AK” Kelly Jr. and his legacy in Minnesota hip-hop.</p>
+        </div>
+        <a href="/news/big-homie-ak-man-of-the-year-2026/" className="blu-chek-home-button">READ THE TRIBUTE</a>
+      </section>
+      <section className="blu-chek-home-feature" aria-labelledby="karson-news-title">
        <div className="blu-chek-home-copy">
          <p className="blu-chek-home-eyebrow">ARTIST NEWS</p>
          <h2 id="karson-news-title">KARSON BLU BUILDS MOMENTUM</h2>
