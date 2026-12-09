@@ -56,7 +56,7 @@ export default function PublisherAbout() {
         </p>
         <h2 style={styles.heading}>Contact the publisher</h2>
         <p>
-          For editorial inquiries, news tips or corrections, contact <a href="mailto:aj@bluskrew.media" style={styles.link}>aj@bluskrew.media</a>. For booking and business inquiries, visit our <a href="/contact" style={styles.link}>contact page</a>.
+          For editorial inquiries, news tips or corrections, contact <a href="mailto:aj@bluskrew.media" style={styles.link}>aj@bluskrew.media</a>. For booking and business inquiries, visit our <a href="/contact/" style={styles.link}>contact page</a>.
         </p>
         <p style={{ ...styles.muted, fontSize: "14px", borderTop: "1px solid #31475b", paddingTop: "22px", marginTop: "36px" }}>Blu’s Krew Media LLC · Live Life Elevated &amp; Maintain Entertainment founding partnership</p>
       </article>

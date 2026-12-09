@@ -69,22 +69,22 @@ const pathToPage = (pathname) => {
 
 const pageToPath = {
   home: "/",
-  karson: "/karsonblu",
-  ktmello: "/ktmello",
-  jay2x: "/jay2x",
-  j74l: "/j74l",
-  aj: "/aj",
-  brina: "/brina",
-  duke: "/duke",
-  community: "/community",
-  about: "/about",
-  shop: "/shop",
-  contact: "/contact",
-  events: "/events",
-  vendors: "/vendors",
-  "vendor-application-received": "/vendor-application-received",
-  "blu-chek-reviews": "/blu-chek-reviews",
-  "blu-chek-publisher": "/blu-chek-publisher",
+  karson: "/karsonblu/",
+  ktmello: "/ktmello/",
+  jay2x: "/jay2x/",
+  j74l: "/j74l/",
+  aj: "/aj/",
+  brina: "/brina/",
+  duke: "/duke/",
+  community: "/community/",
+  about: "/about/",
+  shop: "/shop/",
+  contact: "/contact/",
+  events: "/events/",
+  vendors: "/vendors/",
+  "vendor-application-received": "/vendor-application-received/",
+  "blu-chek-reviews": "/blu-chek-reviews/",
+  "blu-chek-publisher": "/blu-chek-publisher/",
 };
 
 export default function App() {
@@ -121,7 +121,7 @@ if (page === "community") return (
     <article style={{ width: "100%", maxWidth: "800px", margin: "0 auto", boxSizing: "border-box", overflowWrap: "anywhere" }}>
       <nav style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "16px", marginBottom: "32px", fontSize: "14px" }}>
         <a href="/" style={{ color: "#b9e7ff", textDecoration: "none" }}>← Blu’s Krew Home</a>
-        <a href="/community" style={{ color: "#b9e7ff", textDecoration: "none", fontWeight: 700 }}>Community</a>
+        <a href="/community/" style={{ color: "#b9e7ff", textDecoration: "none", fontWeight: 700 }}>Community</a>
       </nav>
       <p style={{ color: "#9dd8f5", fontWeight: 800, letterSpacing: "0.15em", fontSize: "12px", textTransform: "uppercase", margin: "0 0 12px" }}>BLU’S KREW × LIVE LIFE ELEVATED • COMMUNITY</p>
       <h1 style={{ fontSize: "clamp(34px, 7vw, 58px)", lineHeight: 1.08, letterSpacing: "-0.035em", margin: "0 0 15px" }}>Gratitude in Action</h1>
@@ -363,21 +363,21 @@ boxSizing: "border-box",
           <a href="/">Home</a>
 <a href="/#artists">Artists</a>
 <a href="/#media">Media</a>
-<a href="/news">News</a>
-<a href="/about">About</a>
-<a href="/community">Community</a>
+<a href="/news/">News</a>
+<a href="/about/">About</a>
+<a href="/community/">Community</a>
 <a href="/#artist-development">Artist Development</a>
-<a className="site-nav-feature" href="/blu-chek-reviews">Reviews</a>
-<a href="/shop">Shop</a>
-<a href="/events">Events</a>
-<a href="/contact">Contact</a>
+<a className="site-nav-feature" href="/blu-chek-reviews/">Reviews</a>
+<a href="/shop/">Shop</a>
+<a href="/events/">Events</a>
+<a href="/contact/">Contact</a>
           </div>
         </nav>
      <Hero />
      <div className="bk-home-actions" aria-label="Blu’s Krew quick actions">
-       <a href="/events">EVENT TICKETS</a>
-       <a href="/blu-chek-reviews">SUBMIT MUSIC FOR REVIEW</a>
-       <a href="/contact">BOOKINGS & PARTNERSHIPS</a>
+       <a href="/events/">EVENT TICKETS</a>
+       <a href="/blu-chek-reviews/">SUBMIT MUSIC FOR REVIEW</a>
+       <a href="/contact/">BOOKINGS & PARTNERSHIPS</a>
      </div>
 
      <section className="blu-chek-home-feature">
@@ -389,7 +389,7 @@ boxSizing: "border-box",
            with direct feedback from a management, marketing and audience perspective.
          </p>
        </div>
-       <a href="/blu-chek-reviews" className="blu-chek-home-button">READ THE REVIEWS</a>
+       <a href="/blu-chek-reviews/" className="blu-chek-home-button">READ THE REVIEWS</a>
      </section>
 
      <section className="blu-chek-home-feature" aria-labelledby="ak-news-title">
@@ -406,7 +406,7 @@ boxSizing: "border-box",
          <h2 id="karson-news-title">KARSON BLU BUILDS MOMENTUM</h2>
          <p>Music, live performances, and 2026 Female Artist of the Year recognition. Read Karson’s latest chapter.</p>
        </div>
-       <a href="/news/karson-blu-builds-momentum-2026" className="blu-chek-home-button">READ THE STORY</a>
+       <a href="/news/karson-blu-builds-momentum-2026/" className="blu-chek-home-button">READ THE STORY</a>
      </section>
 
      <section className="sponsors-section">
@@ -552,14 +552,14 @@ boxSizing: "border-box",
       <p>Senior Founding Partner • CEO, Media</p>
       <span>Media leadership and strategy.</span>
     </a>
-    <a className="krew-card" href="/duke"><h3>MAINTAIN | THE ORCHESTRATOR</h3><p>Senior Founding Partner • CEO, Entertainment</p><span>Founder of Maintain Entertainment</span></a>
+    <a className="krew-card" href="/duke/"><h3>MAINTAIN | THE ORCHESTRATOR</h3><p>Senior Founding Partner • CEO, Entertainment</p><span>Founder of Maintain Entertainment</span></a>
     <a
       className="krew-card"
-      href="/brina"
+      href="/brina/"
       onClick={() => {
         window.gtag?.("event", "page_view", {
           page_title: "Brina | Chief Administration Officer",
-          page_path: "/brina",
+          page_path: "/brina/",
         });
       }}
     >

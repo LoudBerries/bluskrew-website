@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 const dist = "dist";
 const source = readFileSync(join(dist, "index.html"), "utf8");
-const pageUrl = "https://bluskrew.media/community";
+const pageUrl = "https://bluskrew.media/community/";
 const imageUrl = "https://bluskrew.media/ChatGPT%20Image%20Nov%2028%2C%202026%2C%2010_55_20%20PM.jpg";
 const title = "Gratitude in Action | Live Life Elevated & Blu’s Krew";
 const summary = "Live Life Elevated and Blu’s Krew volunteered at Feed My Starving Children in Coon Rapids, helping pack 15,984 meals alongside Twin Cities families.";

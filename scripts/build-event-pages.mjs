@@ -116,18 +116,21 @@ const seoPages = [
   ["j74l", "J74L | Artist Profile & Booking | Blu's Krew", "Explore J74L's artist profile, music and booking information with Blu's Krew Media."],
   ["aj", "AJ Harris | Founder of Blu's Krew Media", "Meet AJ Harris, founder and creative director of Blu's Krew Media."],
   ["brina", "Brina | Chief Administration Officer | Blu's Krew", "Meet Brina, Chief Administration Officer of Blu's Krew. Scheduling, outreach, client vetting, and a drive to help artists win."],
+  ["duke", "Maintain | The Orchestrator | Blu's Krew", "Meet Maintain, senior founding partner and CEO of Entertainment at Blu's Krew."],
+  ["blu-chek-publisher", "Blu Chek Publisher | Blu's Krew", "Private review publishing control."],
   ["shop", "Shop | Blu's Krew", "Explore merchandise from Blu's Krew and its artists."],
   ["contact", "Contact | Blu's Krew Media", "Contact Blu's Krew Media about bookings, partnerships, events and artist opportunities."],
   ["blu-chek-reviews", "Blu Chek Record Reviews | Blu's Krew", "Explore Blu Chek record reviews and submit independent music for review."]
 ];
 for (const [path, title, description] of seoPages) {
   const safe = value => value.replaceAll("&", "&amp;").replaceAll('"', "&quot;");
-  const url = "https://bluskrew.media/" + path + (path === "brina" ? "" : "/");
+  const url = "https://bluskrew.media/" + path + "/";
   const shareImage = path === "brina" ? "brina.jpeg" : "blus-krew-share.jpg";
   const meta = `
     <title>${safe(title)}</title>
     <meta name="description" content="${safe(description)}" />
     <link rel="canonical" href="${url}" />
+    ${path === "blu-chek-publisher" ? '<meta name="robots" content="noindex" />' : ""}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Blu's Krew" />
     <meta property="og:title" content="${safe(title)}" />
