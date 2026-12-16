@@ -392,6 +392,15 @@ boxSizing: "border-box",
        <a href="/blu-chek-reviews/" className="blu-chek-home-button">READ THE REVIEWS</a>
      </section>
 
+     <section className="blu-chek-home-feature" aria-labelledby="big-vinaa-news-title">
+        <div className="blu-chek-home-copy">
+          <p className="blu-chek-home-eyebrow">ARTIST SPOTLIGHT</p>
+          <h2 id="big-vinaa-news-title">BIG VINAA: BUILDING A MOVEMENT BEYOND MUSIC</h2>
+          <p>Big Vinaa talks Loving The Crew, community outreach, Polo Scott and her next chapter in Minnesota hip-hop.</p>
+        </div>
+        <a href="/news/big-vinaa-loving-the-crew-minneapolis/" className="blu-chek-home-button">READ THE STORY</a>
+      </section>
+
      <section className="blu-chek-home-feature" aria-labelledby="ak-news-title">
         <div className="blu-chek-home-copy">
           <p className="blu-chek-home-eyebrow">MAN OF THE YEAR 2026</p>
