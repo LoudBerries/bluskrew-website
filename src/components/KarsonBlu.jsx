@@ -1,4 +1,5 @@
 import { useState } from "react";
+import NetlifyForm from "./NetlifyForm";
 import karsonGoto from "../assets/images/karson-goto.jpeg";
 import mineyMoeCover from "../assets/images/miney-moe-cover.jpeg";
 import shirtBlack from "../assets/images/karson-shirt-black.png";
@@ -96,7 +97,10 @@ function KarsonBlu({ onBack, onShop }) {
       <section className="karson-bio" aria-labelledby="karson-news-title">
         <h2 id="karson-news-title">THE LATEST CHAPTER</h2>
         <p>Music, live performances, and Artist of the Year recognition.</p>
-        <a href="/news/karson-blu-builds-momentum-2026" style={{color: '#8cdaff'}}>Read the Karson Blu feature →</a>
+        <a href="/news/karson-blu-builds-momentum-2026/" style={{color: '#8cdaff'}}>Read the Karson Blu feature →</a>
+        <h3>Radio &amp; interviews</h3>
+        <p>Karson Blu’s “Miney Moe” has received radio support from Live100 WURM and Rap Nerd Radio. Her interview with DJ Lazy K is available through Shaq Fu Radio.</p>
+        <a href="https://www.shaqfuradio.com/dj-lazy-k-mixes-on-demand/" target="_blank" rel="noopener noreferrer" style={{color: '#8cdaff'}}>DJ Lazy K — mixes and interviews on demand ↗</a>
       </section>
 
       <section className="karson-options">
@@ -295,13 +299,7 @@ function KarsonBlu({ onBack, onShop }) {
  {activeSection === "booking" && (
   <section className="karson-booking">
     <h2>BOOK KARSON BLU</h2>
-  <form
-  className="booking-form"
-  name="karson-booking"
-  method="POST"
-  data-netlify="true"
->
-  <input type="hidden" name="form-name" value="karson-booking" />
+  <NetlifyForm className="booking-form" name="karson-booking" submitClassName="booking-submit">
   <input
   type="text"
   name="name"
@@ -348,10 +346,8 @@ function KarsonBlu({ onBack, onShop }) {
   placeholder="TELL US ABOUT THE EVENT"
 ></textarea>
 
-<button type="submit" className="booking-submit">
-  SUBMIT BOOKING REQUEST
-</button>
-</form>
+</NetlifyForm>
+<p className="booking-fallback">Prefer email? <a href="mailto:booking@bluskrew.media">booking@bluskrew.media</a></p>
   </section>
 )}
     </div>

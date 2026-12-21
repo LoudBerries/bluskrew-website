@@ -14,11 +14,11 @@ function AJ({ onBack }) {
         </div>
 
         <div className="aj-hero-copy">
-          <p className="aj-eyebrow">FOUNDER • MANAGER • CREATIVE DIRECTOR</p>
+          <p className="aj-eyebrow">CO-FOUNDER • CEO OF BLU’S KREW MEDIA</p>
 
           <h1>AJ HARRIS</h1>
 
-          <h2>The guy behind Blu's Krew.</h2>
+          <h2>Media leadership and artist development.</h2>
 
           <p className="aj-tagline">
             Somehow, this became my job.
@@ -67,8 +67,7 @@ function AJ({ onBack }) {
   <h2>Support is the business.</h2>
 
   <p>
-    AJ Harris is the founder of Blu's Krew, a Minneapolis-based artist
-    management, media and entertainment company built around a simple idea:
+    AJ Harris is Co-Founder of Blu’s Krew and CEO of Blu’s Krew Media. Built through the founding partnership between Live Life Elevated and Maintain Entertainment, Blu’s Krew is a Minneapolis-based media and entertainment company centered on a simple idea:
     talented people need more than representation. They need support.
   </p>
 
@@ -180,6 +179,12 @@ function AJ({ onBack }) {
 </div>
   </div>
 </section>
+      <section className="aj-about aj-consultation" aria-labelledby="artist-consultation">
+        <p className="aj-section-label">ARTIST CONSULTATIONS</p>
+        <h2 id="artist-consultation">30-minute strategy session</h2>
+        <p>$50 · Zoom. Discuss your release plan, branding, artist development and next steps with AJ Harris.</p>
+        <a href="mailto:consulting@bluskrew.media?subject=Artist%20Consultation">Request a consultation: consulting@bluskrew.media</a>
+      </section>
     </main>
   );
 }

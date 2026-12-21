@@ -7,14 +7,14 @@ function Brina({ onBack }) {
 
       <section className="aj-hero" aria-labelledby="brina-name">
         <div className="aj-hero-image brina-portrait">
-          <img src="/images/brina.jpeg" alt="Brina, Chief Administration Officer of Blu’s Krew" width="852" height="1553" />
+          <img src="/images/brina.jpeg" alt="Brina, Chief Administrative Officer of Blu’s Krew" width="852" height="1553" />
         </div>
         <div className="aj-hero-copy">
-          <p className="aj-eyebrow">CHIEF ADMINISTRATION OFFICER (CAO)</p>
+          <p className="aj-eyebrow">CHIEF ADMINISTRATIVE OFFICER (CAO)</p>
           <h1 id="brina-name">BRINA</h1>
           <h2>Driven to see people win.</h2>
           <p className="brina-intro">
-            Brina handles scheduling, outreach, and vetting potential clients
+            As Junior Partner and Chief Administrative Officer, Brina handles scheduling, calls, event coordination, outreach, and vetting potential clients
             for Blu’s Krew—helping organize the work and relationships that
             move the company forward.
           </p>

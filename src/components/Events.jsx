@@ -6,7 +6,7 @@ import "./Events.css";
 const events = [
   {
     id: "roast-of-ak-2026",
-    title: "THE ROAST OF BIG HOMIE AK",
+    title: "THE ROAST OF AK BLOCCBOSS",
     kicker: "BLU'S KREW PRESENTS · LIVE AT THE CABOOZE",
     date: "2026-12-12T18:00:00-06:00",
     month: "DEC",
@@ -20,11 +20,8 @@ const events = [
     description:
       "One unforgettable night celebrating Big Homie AK: family, mentor, champion. The roast brings stories, laughs, and the community together, followed by a 90s dance party featuring DJ AK until close.",
     flyer: roastFlyer,
-    ticketUrl: "https://www.etix.com/ticket/p/89115535/the-roast-of-big-homie-ak-minneapolis-the-cabooze",
-    ticketLabel: "BUY TICKETS ON ETIX",
-    extra: "Roast admission and dance party · Dance-party-only tickets also available",
+    extra: "Past event",
     tags: ["LIVE ROAST", "90s DANCE PARTY", "DJ AK"],
-    vendorApplications: true,
   },
   {
     id: "jay2x-zeus-rebel-waters-acadia-2026",
@@ -102,7 +99,7 @@ export default function Events({ onBack }) {
             </div>
           </article>
         ))}
-        {archived.length > 0 && <section className="bk-events-past"><h2>PAST EVENTS</h2>{archived.map(event => <p key={event.id}>{event.title} · {event.month} {event.day}, {event.year}</p>)}</section>}
+        {archived.length > 0 && <section className="bk-events-past"><h2>PAST EVENTS</h2>{archived.map(event => <p key={event.id}>{event.title} · {event.month} {event.day}, {event.year}{event.id === "roast-of-ak-2026" && <> · <a href="/news/big-homie-ak-man-of-the-year-2026/">Read the Man of the Year tribute</a></>}</p>)}</section>}
       </section>
       <footer className="bk-events-footer"><strong>BRING YOUR EVENT TO LIFE.</strong><p>Booking, creative production, partnerships, and live experiences.</p><a href="mailto:booking@bluskrew.media?subject=Blu%27s%20Krew%20Event%20Partnership">PARTNER WITH BLU'S KREW ↗</a></footer>
     </main>

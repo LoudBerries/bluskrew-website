@@ -40,8 +40,10 @@
 /about/ /about/index.html 200
 /community /community/index.html 200
 /community/ /community/index.html 200
-/duke /duke/index.html 200
-/duke/ /duke/index.html 200
+/duke /maintain/ 301!
+/duke/ /maintain/ 301!
+/maintain /maintain/index.html 200
+/maintain/ /maintain/index.html 200
 /news/big-homie-ak-man-of-the-year-2026 /news/big-homie-ak-man-of-the-year-2026/index.html 200
 /news/big-homie-ak-man-of-the-year-2026/ /news/big-homie-ak-man-of-the-year-2026/index.html 200
 /news/big-vinaa-loving-the-crew-minneapolis /news/big-vinaa-loving-the-crew-minneapolis/index.html 200

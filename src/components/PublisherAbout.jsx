@@ -39,8 +39,8 @@ export default function PublisherAbout() {
         <h2 style={styles.heading}>Ownership &amp; executive leadership</h2>
         <p>Blu’s Krew was established through the equal founding partnership of AJ Harris of Live Life Elevated and Maintain of Maintain Entertainment. The senior founding partners share responsibility for the strategic direction and growth of the Blu’s Krew enterprise.</p>
         <section aria-label="Executive leadership" style={{ display: "grid", gap: 12 }}>
-          <div style={{ border: "1px solid #31475b", borderRadius: 12, padding: 18 }}><strong><a href="/aj/" style={styles.link}>AJ Harris</a></strong><br />Senior Founding Partner · CEO, Blu’s Krew Media</div>
-          <div style={{ border: "1px solid #31475b", borderRadius: 12, padding: 18 }}><strong><a href="/duke/" style={styles.link}>Maintain | The Orchestrator</a></strong><br />Senior Founding Partner · CEO, Blu’s Krew Entertainment</div>
+          <div style={{ border: "1px solid #31475b", borderRadius: 12, padding: 18 }}><strong><a href="/aj/" style={styles.link}>AJ Harris</a></strong><br />Senior Founding Partner · CEO of Blu’s Krew Media</div>
+          <div style={{ border: "1px solid #31475b", borderRadius: 12, padding: 18 }}><strong><a href="/maintain/" style={styles.link}>Maintain | The Orchestrator</a></strong><br />Co-Founder · CEO of Blu’s Krew Entertainment</div>
           <div style={{ border: "1px solid #31475b", borderRadius: 12, padding: 18 }}><strong><a href="/brina/" style={styles.link}>Brina</a></strong><br />Junior Partner · Chief Administrative Officer</div>
         </section>
         <h2 style={styles.heading}>Editorial standards</h2>

@@ -1,32 +1,8 @@
 import { useState } from "react";
+import NetlifyForm from "./NetlifyForm";
 import ktMelloMain from "../assets/images/kt-mello-main.jpeg";
-import mineyMoeCover from "../assets/images/miney-moe-cover.jpeg";
-import shirtBlack from "../assets/images/karson-shirt-black.png";
-import shirtGray from "../assets/images/karson-shirt-gray.png";
-import shirtBlue from "../assets/images/karson-shirt-blue.jpeg";
-import shirtWhite from "../assets/images/karson-shirt-white.png";
-import scratchBlack from "../assets/images/scratch-black.png";
-import scratchWhite from "../assets/images/scratch-white.png";
 function KTMello({ onBack, onShop }) {
-  const handleBookingSubmit = async (e) => {
-  e.preventDefault();
-
-  const form = e.target;
-  const formData = new FormData(form);
-
-  await fetch("/", {
-    method: "POST",
-    headers: { "Content-Type": "application/x-www-form-urlencoded" },
-    body: new URLSearchParams(formData).toString(),
-  });
-
-  alert("Booking request sent!");
-  form.reset();
-};
   const [activeSection, setActiveSection] = useState(null);
-  const [selectedShirt, setSelectedShirt] = useState(shirtBlack);
-  const [selectedSize, setSelectedSize] = useState("M");
-  const [selectedScratch, setSelectedScratch] = useState(scratchBlack);
   return (
   
     <div className="karson-page">
@@ -164,13 +140,7 @@ function KTMello({ onBack, onShop }) {
  {activeSection === "booking" && (
   <section className="kt-mello-booking">
   <h2>BOOK KT MELLO</h2>
-  <form onSubmit={handleBookingSubmit}
-  className="booking-form"
-  name="kt-mello-booking"
-  method="POST"
-  data-netlify="true"
->
-  <input type="hidden" name="form-name" value="kt-mello-booking" />
+  <NetlifyForm className="booking-form" name="kt-mello-booking" submitClassName="booking-submit">
   <input
   type="text"
   name="name"
@@ -217,10 +187,8 @@ function KTMello({ onBack, onShop }) {
   placeholder="TELL US ABOUT THE EVENT"
 ></textarea>
 
-<button type="submit" className="booking-submit">
-  SUBMIT BOOKING REQUEST
-</button>
-</form>
+</NetlifyForm>
+<p className="booking-fallback">Prefer email? <a href="mailto:booking@bluskrew.media">booking@bluskrew.media</a></p>
   </section>
 )}
     </div>

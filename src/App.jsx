@@ -8,7 +8,8 @@ import Jay2X from "./components/Jay2X";
 import J74L from "./components/J74L";
 import AJ from "./components/aj";
 import Brina from "./components/Brina";
-import Duke from "./components/Duke";
+import Maintain from "./components/Maintain";
+import NetlifyForm from "./components/NetlifyForm";
 import PublisherAbout from "./components/PublisherAbout";
 import "./App.css";
 import karsonLogo from './assets/images/karson-blu-logo.jpg.jpeg'
@@ -22,7 +23,6 @@ import j74lPhoto from "./assets/images/j74l-photo.png";
 import Shop from "./components/Shop";
 import urbanDripLogo from "./assets/images/urban-drip-logo.jpeg";
 import loudberriesLogo from "./assets/images/loudberries-logo.jpeg";
-import lonnie808Photo from "./assets/images/lonnie808-main.jpeg";
 import frlQuonPhoto from "./assets/images/frl-quon-main.jpeg";
 import BluChekReviews from "./components/BluChekReviews";
 import BluChekPublisher from "./components/BluChekPublisher";
@@ -51,7 +51,7 @@ const pathToPage = (pathname) => {
     "/j74l": "j74l",
     "/aj": "aj",
     "/brina": "brina",
-    "/duke": "duke",
+    "/maintain": "maintain",
     "/community": "community",
     "/about": "about",
     "/aj-harris": "aj",
@@ -75,7 +75,7 @@ const pageToPath = {
   j74l: "/j74l/",
   aj: "/aj/",
   brina: "/brina/",
-  duke: "/duke/",
+  maintain: "/maintain/",
   community: "/community/",
   about: "/about/",
   shop: "/shop/",
@@ -191,7 +191,7 @@ if (page === "jay2x") {
 if (page === "j74l") {
   return <J74L onBack={() => navigate("home")} onShop={() => { setShopReturnPage("j74l"); navigate("shop"); }} />;
 }
-if (page === "duke") { return <Duke onBack={() => navigate("home")} />; }
+if (page === "maintain") { return <Maintain onBack={() => navigate("home")} />; }
 if (page === "brina") {
   return <Brina onBack={() => navigate("home")} />;
 }
@@ -234,14 +234,10 @@ if (page === "contact") {
       <section className="contact-section">
         <h2>CONTACT</h2>
         <p className="contact-intro">Let's build something.</p>
+        <p>For bookings and partnerships, email <a href="mailto:booking@bluskrew.media">booking@bluskrew.media</a>.</p>
+        <p>Artist consultations: <a href="mailto:consulting@bluskrew.media?subject=Artist%20Consultation">$50 for a 30-minute Zoom session</a>.</p>
 
-        <form
-          name="general-contact"
-          method="POST"
-          data-netlify="true"
-          className="contact-form"
-        >
-          <input type="hidden" name="form-name" value="general-contact" />
+        <NetlifyForm name="general-contact" className="contact-form" submitLabel="SEND" successMessage="Your message was sent. Our team will be in touch.">
 
           <input type="text" name="name" placeholder="Name" required />
           <input type="email" name="email" placeholder="Email" required />
@@ -263,8 +259,7 @@ if (page === "contact") {
             required
           />
 
-          <button type="submit">SEND</button>
-        </form>
+        </NetlifyForm>
       </section>
       <section id="standard-guest-list" className="contact-section">
   <h2>THE STANDARD</h2>
@@ -272,17 +267,7 @@ if (page === "contact") {
     Join the guest list. Leave the streetwear in the streets.
   </p>
 
-  <form
-    name="standard-guest-list"
-    method="POST"
-    data-netlify="true"
-    className="contact-form"
-  >
-    <input
-      type="hidden"
-      name="form-name"
-      value="standard-guest-list"
-    />
+  <NetlifyForm name="standard-guest-list" className="contact-form" submitLabel="JOIN THE GUEST LIST" successMessage="Your guest list request was sent.">
 
     <input
       type="text"
@@ -332,8 +317,7 @@ if (page === "contact") {
       Keep me updated about future The Standard events.
     </label>
 
-    <button type="submit">JOIN THE GUEST LIST</button>
-  </form>
+  </NetlifyForm>
 </section>
     </main>
   );
@@ -375,7 +359,7 @@ boxSizing: "border-box",
         </nav>
      <Hero />
      <div className="bk-home-actions" aria-label="Blu’s Krew quick actions">
-       <a href="/events/">EVENT TICKETS</a>
+       <a href="/events/">LIVE EVENTS</a>
        <a href="/blu-chek-reviews/">SUBMIT MUSIC FOR REVIEW</a>
        <a href="/contact/">BOOKINGS & PARTNERSHIPS</a>
      </div>
@@ -558,16 +542,16 @@ boxSizing: "border-box",
   }}
 >
       <h3>AJ HARRIS</h3>
-      <p>Senior Founding Partner • CEO, Media</p>
+      <p>Senior Founding Partner • CEO of Blu’s Krew Media</p>
       <span>Media leadership and strategy.</span>
     </a>
-    <a className="krew-card" href="/duke/"><h3>MAINTAIN | THE ORCHESTRATOR</h3><p>Senior Founding Partner • CEO, Entertainment</p><span>Founder of Maintain Entertainment</span></a>
+    <a className="krew-card" href="/maintain/"><h3>MAINTAIN | THE ORCHESTRATOR</h3><p>Co-Founder • CEO of Blu’s Krew Entertainment</p><span>Founder of Maintain Entertainment</span></a>
     <a
       className="krew-card"
       href="/brina/"
       onClick={() => {
         window.gtag?.("event", "page_view", {
-          page_title: "Brina | Chief Administration Officer",
+          page_title: "Brina | Chief Administrative Officer",
           page_path: "/brina/",
         });
       }}
@@ -580,24 +564,8 @@ boxSizing: "border-box",
 </section>
  <section id="artist-development" className="developing-section">
   <h2>ARTIST DEVELOPMENT</h2>
-  <p className="contact-intro">Signed artists building the next chapter with Blu's Krew.</p>
-
+  <p className="contact-intro">Developing talent building the next chapter with Blu's Krew.</p>
   <div className="developing-grid">
-    
-  </div>
-
-  <h3>DEVELOPING TALENT</h3>
-  <div className="developing-grid">
-    <a
-      href="https://www.instagram.com/gotdamnlonnie/"
-      target="_blank"
-      rel="noopener noreferrer"
-      className="developing-card"
-    >
-      <img src={lonnie808Photo} alt="Lonnie808" />
-      <h3>LONNIE808</h3>
-      <p>@gotdamnlonnie</p>
-    </a>
     <a
   href="https://www.instagram.com/frl.quon/"
   target="_blank"

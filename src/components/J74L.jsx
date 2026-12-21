@@ -1,34 +1,10 @@
 import { useState } from "react";
+import NetlifyForm from "./NetlifyForm";
 import j74lMain from "../assets/images/j74l-main.jpeg";
 import anthem from "../assets/audio/Anthem.mp3";
 import anthemCover from "../assets/images/j74l-anthem.png";
-import mineyMoeCover from "../assets/images/miney-moe-cover.jpeg";
-import shirtBlack from "../assets/images/karson-shirt-black.png";
-import shirtGray from "../assets/images/karson-shirt-gray.png";
-import shirtBlue from "../assets/images/karson-shirt-blue.jpeg";
-import shirtWhite from "../assets/images/karson-shirt-white.png";
-import scratchBlack from "../assets/images/scratch-black.png";
-import scratchWhite from "../assets/images/scratch-white.png";
 function J74L({ onBack, onShop }) {
-  const handleBookingSubmit = async (e) => {
-  e.preventDefault();
-
-  const form = e.target;
-  const formData = new FormData(form);
-
-  await fetch("/", {
-    method: "POST",
-    headers: { "Content-Type": "application/x-www-form-urlencoded" },
-    body: new URLSearchParams(formData).toString(),
-  });
-
-  alert("Booking request sent!");
-  form.reset();
-};
   const [activeSection, setActiveSection] = useState(null);
-  const [selectedShirt, setSelectedShirt] = useState(shirtBlack);
-  const [selectedSize, setSelectedSize] = useState("M");
-  const [selectedScratch, setSelectedScratch] = useState(scratchBlack);
   return (
   
     <div className="karson-page">
@@ -62,9 +38,6 @@ function J74L({ onBack, onShop }) {
   <span>@j74l_grim</span>
 </a>
         <div className="karson-bio">
-  <h2>ABOUT JAY2X</h2>
-
-<div className="karson-bio">
   <h2>ABOUT J74L</h2>
 
   <p>
@@ -94,8 +67,6 @@ function J74L({ onBack, onShop }) {
   <p>
     Pain. Passion. Perseverance. J74L.
   </p>
-</div>
-  
 </div>
       </section>
 
@@ -190,13 +161,7 @@ function J74L({ onBack, onShop }) {
  {activeSection === "booking" && (
   <section className="j74l-booking">
   <h2>BOOK J74L</h2>
-  <form onSubmit={handleBookingSubmit}
-  className="booking-form"
-  name="j74l-booking"
-  method="POST"
-  data-netlify="true"
->
-  <input type="hidden" name="form-name" value="j74l-booking" />
+  <NetlifyForm className="booking-form" name="j74l-booking" submitClassName="booking-submit">
   <input
   type="text"
   name="name"
@@ -243,10 +208,8 @@ function J74L({ onBack, onShop }) {
   placeholder="TELL US ABOUT THE EVENT"
 ></textarea>
 
-<button type="submit" className="booking-submit">
-  SUBMIT BOOKING REQUEST
-</button>
-</form>
+</NetlifyForm>
+<p className="booking-fallback">Prefer email? <a href="mailto:booking@bluskrew.media">booking@bluskrew.media</a></p>
   </section>
 )}
     </div>
