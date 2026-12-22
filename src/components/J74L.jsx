@@ -75,6 +75,7 @@ function J74L({ onBack, onShop }) {
   alt="J74L"
   className="karson-hero-photo j74l-hero-photo"
 />
+      <section className="karson-options" aria-label="Latest news"><a className="karson-option" href="/news/j74l-return-of-the-wolf-general/">READ: THE RETURN OF THE WOLF GENERAL</a></section>
       <section className="karson-options">
 
        <button
