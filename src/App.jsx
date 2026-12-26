@@ -235,7 +235,7 @@ if (page === "contact") {
         <h2>CONTACT</h2>
         <p className="contact-intro">Let's build something.</p>
         <p>For bookings and partnerships, email <a href="mailto:booking@bluskrew.media">booking@bluskrew.media</a>.</p>
-        <p>Artist consultations: <a href="mailto:consulting@bluskrew.media?subject=Artist%20Consultation">$50 for a 30-minute Zoom session</a>.</p>
+        <p>Artist consultations: <a href="mailto:consulting@bluskrew.media?subject=Free%2030-minute%20artist%20consultation">Request a free 30-minute introductory consultation</a>. A personalized 60-minute strategy consultation costs $50; there is no obligation to purchase.</p>
 
         <NetlifyForm name="general-contact" className="contact-form" submitLabel="SEND" successMessage="Your message was sent. Our team will be in touch.">
 
@@ -374,6 +374,15 @@ boxSizing: "border-box",
          </p>
        </div>
        <a href="/blu-chek-reviews/" className="blu-chek-home-button">READ THE REVIEWS</a>
+     </section>
+
+     <section className="blu-chek-home-feature" aria-labelledby="independent-artist-news-title">
+       <div className="blu-chek-home-copy">
+         <p className="blu-chek-home-eyebrow">ARTIST DEVELOPMENT</p>
+         <h2 id="independent-artist-news-title">HOW TO GROW AS AN INDEPENDENT ARTIST</h2>
+         <p>Moving beyond your hometown starts with a strategy. Discover what may be holding your career back.</p>
+       </div>
+       <a href="/news/how-to-grow-as-an-independent-artist/" className="blu-chek-home-button">READ THE ARTICLE</a>
      </section>
 
      <section className="blu-chek-home-feature" aria-labelledby="big-vinaa-news-title">
