@@ -1,9 +1,27 @@
 import React from "react";
 import roastFlyer from "../assets/images/roast-of-ak-flyer.jpg";
 import jay2xFlyer from "../assets/images/jay2x-zeus-rebel-waters-acadia-2026.jpg";
+import springFestFlyer from "../assets/images/spring-fest-2027.jpg";
 import "./Events.css";
 
 const events = [
+  {
+    id: "spring-fest-2027",
+    title: "SPRING FEST 2027 · FEATURING FINESSE 2TYMES",
+    kicker: "SME ROME, LO CASH PRODUCTIONZ AND MOP PRESENT",
+    date: "2027-03-26T19:00:00-05:00",
+    month: "MAR",
+    day: "26",
+    year: "2027",
+    location: "Sanctuary Event Center",
+    address: "670 4th Ave. N, Fargo, ND 58102",
+    timeLabel: "7:00 PM – 11:00 PM CT",
+    admission: "Ticket information not available",
+    description:
+      "Blu’s Krew artist Karson Blu appears as a special guest at Spring Fest 2027, featuring Finesse 2Tymes. Hosted by FNG Shugga, co-hosted by Slimmy Him’Runtz, with sounds by DJ OG Carter.",
+    flyer: springFestFlyer,
+    tags: ["KARSON BLU · SPECIAL GUEST", "FINESSE 2TYMES", "FARGO, ND"],
+  },
   {
     id: "roast-of-ak-2026",
     title: "THE ROAST OF AK BLOCCBOSS",
@@ -72,10 +90,14 @@ export default function Events({ onBack }) {
                 <span className="bk-event-art-small">A NIGHT FOR THE LEGEND</span>
                 <strong>THE ROAST<br /><em>OF BIG HOMIE</em><br />AK</strong>
                 <span className="bk-event-art-footer">FAMILY · MENTOR · CHAMPION</span>
-              </> : <>
+              </> : event.id === "jay2x-zeus-rebel-waters-acadia-2026" ? <>
                 <span className="bk-event-presented">PINNACLE PROMOTIONS PRESENTS</span>
                 <strong>ZEUS<br />REBEL WATERS</strong>
                 <span className="bk-event-art-footer">FEATURING JAY2X · LIVE AT ACADIA</span>
+              </> : <>
+                <span className="bk-event-presented">SPRING FEST 2027</span>
+                <strong>FINESSE<br />2TYMES</strong>
+                <span className="bk-event-art-footer">SPECIAL GUEST KARSON BLU · FARGO, ND</span>
               </>}
               <div className="bk-event-date"><b>{event.month}</b><strong>{event.day}</strong><span>{event.year}</span></div>
             </div>
@@ -87,11 +109,11 @@ export default function Events({ onBack }) {
               <dl className="bk-event-details">
                 <div><dt>WHEN</dt><dd>{new Date(event.date).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "America/Chicago" })}</dd></div>
                 <div><dt>VENUE</dt><dd>{event.location}<small>{event.address}</small></dd></div>
-                <div><dt>TIME</dt><dd>{event.doors ? `Doors ${event.doors} · Show ${event.show}` : `Music at ${event.show}`}</dd></div>
-                <div><dt>ADMISSION</dt><dd>{event.age} · {event.extra}</dd></div>
+                <div><dt>TIME</dt><dd>{event.timeLabel || (event.doors ? `Doors ${event.doors} · Show ${event.show}` : `Music at ${event.show}`)}</dd></div>
+                <div><dt>ADMISSION</dt><dd>{event.admission || [event.age, event.extra].filter(Boolean).join(" · ")}</dd></div>
               </dl>
               <div className="bk-event-actions">
-                {event.ticketUrl ? <a className="bk-event-ticket" href={event.ticketUrl} target="_blank" rel="noopener noreferrer" onClick={() => window.gtag?.("event", "select_content", { content_type: "event_ticket", item_id: event.id })}>{event.ticketLabel} ↗</a> : <span className="bk-event-coming">{event.extra}</span>}
+                {event.ticketUrl ? <a className="bk-event-ticket" href={event.ticketUrl} target="_blank" rel="noopener noreferrer" onClick={() => window.gtag?.("event", "select_content", { content_type: "event_ticket", item_id: event.id })}>{event.ticketLabel} ↗</a> : event.extra && <span className="bk-event-coming">{event.extra}</span>}
                 <a className="bk-event-contact" href="mailto:booking@bluskrew.media?subject=Event%20Inquiry">EVENT QUESTIONS</a>
               </div>
               {event.ticketUrl && <p className="bk-event-disclaimer">Ticket purchases are completed securely through the official ticketing provider. Ticket types and availability are shown on Etix.</p>}
