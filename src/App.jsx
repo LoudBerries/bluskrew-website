@@ -376,6 +376,15 @@ boxSizing: "border-box",
        <a href="/blu-chek-reviews/" className="blu-chek-home-button">READ THE REVIEWS</a>
      </section>
 
+     <section className="blu-chek-home-feature" aria-labelledby="shardae-news-title">
+       <div className="blu-chek-home-copy">
+         <p className="blu-chek-home-eyebrow">CULTURE &amp; PERSONALITIES</p>
+         <h2 id="shardae-news-title">SHARDAE ROBINSON: IN HER OWN WORDS</h2>
+         <p>The Minnesota multimedia journalist talks community, radio and building DaeTV Network beyond the microphone.</p>
+       </div>
+       <a href="/news/shardae-robinson-in-her-own-words/" className="blu-chek-home-button">READ THE STORY</a>
+     </section>
+
      <section className="blu-chek-home-feature" aria-labelledby="independent-artist-news-title">
        <div className="blu-chek-home-copy">
          <p className="blu-chek-home-eyebrow">ARTIST DEVELOPMENT</p>
