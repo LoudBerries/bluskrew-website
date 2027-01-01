@@ -75,6 +75,22 @@ function J74L({ onBack, onShop }) {
   alt="J74L"
   className="karson-hero-photo j74l-hero-photo"
 />
+      <section className="karson-videos" aria-label="J74L latest release">
+        <h2>J74L — LATEST RELEASE</h2>
+        <p>Released January 1, 2027</p>
+        <div className="j74l-video">
+          <iframe
+            src="https://www.youtube.com/embed/MLPQJBJ8ODI"
+            title="J74L latest release"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+          ></iframe>
+        </div>
+        <a href="https://youtu.be/MLPQJBJ8ODI" target="_blank" rel="noopener noreferrer">
+          Watch on YouTube
+        </a>
+      </section>
       <section className="karson-options" aria-label="Latest news"><a className="karson-option" href="/news/j74l-return-of-the-wolf-general/">READ: THE RETURN OF THE WOLF GENERAL</a></section>
       <section className="karson-options">
 
