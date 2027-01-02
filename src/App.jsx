@@ -376,6 +376,15 @@ boxSizing: "border-box",
        <a href="/blu-chek-reviews/" className="blu-chek-home-button">READ THE REVIEWS</a>
      </section>
 
+     <section className="blu-chek-home-feature" aria-labelledby="music-industry-connections-title">
+       <div className="blu-chek-home-copy">
+         <p className="blu-chek-home-eyebrow">ARTIST DEVELOPMENT</p>
+         <h2 id="music-industry-connections-title">HOW TO BUILD MUSIC INDUSTRY CONNECTIONS AS AN INDEPENDENT ARTIST</h2>
+         <p>A connection can open a door. Your work determines what happens next.</p>
+       </div>
+       <a href="/news/how-to-build-music-industry-connections/" className="blu-chek-home-button">READ THE ARTICLE</a>
+     </section>
+
      <section className="blu-chek-home-feature" aria-labelledby="shardae-news-title">
        <div className="blu-chek-home-copy">
          <p className="blu-chek-home-eyebrow">CULTURE &amp; PERSONALITIES</p>
